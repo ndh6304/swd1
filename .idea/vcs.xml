@@ -3,6 +3,5 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/OrderFlow" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/my-react-app" vcs="Git" />
   </component>
 </project>
